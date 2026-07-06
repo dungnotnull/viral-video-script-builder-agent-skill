@@ -1,0 +1,17 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# OS/editor
+Thumbs.db
+.Desktop.ini
+*.swp
+.DS_Store
+
+# Local environment
+.venv/
+venv/
+.env

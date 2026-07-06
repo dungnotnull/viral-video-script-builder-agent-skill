@@ -1,0 +1,7 @@
+# Normalize all text files to LF in the repo for cross-platform consistency.
+* text=auto eol=lf
+
+# Binary files (none expected, but explicit guard)
+*.png binary
+*.jpg binary
+*.pdf binary

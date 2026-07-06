@@ -1,0 +1,10 @@
+# Production dependencies for the Viral Short-form Video Script Builder knowledge pipeline.
+# The crawl4ai stack is optional: if unavailable, knowledge_updater.py degrades gracefully
+# (logs and exits 0) so the skill keeps working off the existing knowledge base.
+
+# Core (required)
+beautifulsoup4>=4.12,<5.0
+httpx>=0.27,<1.0
+
+# Optional live crawl (only needed for weekly live update runs)
+crawl4ai>=0.3.0
